@@ -4,12 +4,12 @@ public class ArrayPalindrome {
         int i = 0 , j = arr.length-1;
         while(i<j){
             if(arr[i]!= arr[j]){
-                System.err.println("not a palindrome");
+                System.out.println("not a palindrome");
                 return;
             }
             i++;j--;
         }
-        System.err.println("palindrome");
+        System.out.println("palindrome");
     }
 
 }
